@@ -25,3 +25,6 @@ DOMAIN-SUFFIX,citicbank.com
 DOMAIN,bm.szcdn.creditcard.citicbank.citic
 DOMAIN,apiwealthplaza.cfhc.citic
 DOMAIN,wealthplaza.tech.citic
+
+# 平安银行（PINGAN）
+DOMAIN-SUFFIX,pingan.com.cn
