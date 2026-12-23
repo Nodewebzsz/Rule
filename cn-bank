@@ -31,3 +31,6 @@ DOMAIN-SUFFIX,pingan.com.cn
 
 # 华夏银行信用卡（HXB）
 DOMAIN-SUFFIX,hxb.com.cn
+
+# 建设银行（CCB）
+DOMAIN-SUFFIX,ccb.com
