@@ -17,3 +17,11 @@ DOMAIN-SUFFIX,cmbimg.cn
 # 广发银行（CGB）
 DOMAIN-SUFFIX,cgbchina.com.cn
 DOMAIN-SUFFIX,95508.com
+
+# 中信银行信用卡（CITIC）
+DOMAIN-SUFFIX,creditcard.ecitic.com
+DOMAIN-SUFFIX,citicbank.cn
+DOMAIN-SUFFIX,citicbank.com
+DOMAIN,bm.szcdn.creditcard.citicbank.citic
+DOMAIN,apiwealthplaza.cfhc.citic
+DOMAIN,wealthplaza.tech.citic
